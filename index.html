@@ -1,0 +1,143 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Letter - 手紙を届けよう</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: #f8f6f1;
+      color: #48443e;
+      font-family: sans-serif;
+    }
+    header {
+      padding: 24px;
+      text-align: center;
+      border-bottom: 1px solid #e9e3d9;
+      background: #fffefa;
+    }
+    header h1 {
+      margin: 0;
+      font-family: Georgia, serif;
+      font-size: 30px;
+      font-weight: normal;
+      letter-spacing: 5px;
+    }
+    header p {
+      margin: 8px 0 0;
+      color: #999083;
+      font-size: 11px;
+      letter-spacing: 2px;
+    }
+    main {
+      width: min(90%, 520px);
+      margin: 65px auto;
+      text-align: center;
+    }
+    .eyebrow {
+      color: #a99b85;
+      letter-spacing: 3px;
+      font-size: 11px;
+    }
+    h2 {
+      font-family: Georgia, serif;
+      font-size: 29px;
+      font-weight: normal;
+      line-height: 1.7;
+      margin: 18px 0;
+    }
+    .intro {
+      color: #8b857b;
+      font-size: 14px;
+      line-height: 2;
+    }
+    .panel {
+      margin-top: 40px;
+      padding: 30px 24px;
+      background: #fffefa;
+      border: 1px solid #eee8de;
+      border-radius: 4px;
+      text-align: left;
+    }
+    label {
+      display: block;
+      margin-bottom: 12px;
+      font-size: 13px;
+    }
+    textarea {
+      width: 100%;
+      min-height: 150px;
+      padding: 15px;
+      resize: vertical;
+      border: 1px solid #e5ded2;
+      border-radius: 3px;
+      background: #fffefa;
+      font: inherit;
+      font-size: 14px;
+      outline-color: #b9aa91;
+    }
+    button {
+      width: 100%;
+      margin-top: 20px;
+      padding: 15px;
+      border: none;
+      background: #817664;
+      color: white;
+      font-size: 14px;
+      letter-spacing: 2px;
+      cursor: pointer;
+    }
+    button:active { opacity: .8; }
+    .note {
+      margin-top: 18px;
+      color: #aaa196;
+      font-size: 11px;
+      line-height: 1.8;
+    }
+    footer {
+      padding: 30px;
+      text-align: center;
+      color: #aaa196;
+      font-size: 11px;
+      letter-spacing: 2px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Letter</h1>
+    <p>あなたの言葉を、誰かに。</p>
+  </header>
+
+  <main>
+    <p class="eyebrow">ANONYMOUS LETTER</p>
+    <h2>誰かに届けたい言葉を<br>手紙にしてみませんか。</h2>
+    <p class="intro">
+      名前を明かさなくても大丈夫。<br>
+      あなたの気持ちを、自由に綴ってください。
+    </p>
+
+    <section class="panel">
+      <label for="letter">あなたからの手紙</label>
+      <textarea id="letter" maxlength="1000"
+        placeholder="ここに手紙を書いてください..."></textarea>
+      <button type="button" onclick="sendLetter()">手紙を書く</button>
+      <p class="note">
+        ※現在はデザインの試作段階です。<br>
+        まだ手紙の送信・保存はできません。
+      </p>
+    </section>
+  </main>
+
+  <footer>LETTER — A LITTLE MESSAGE FOR SOMEONE</footer>
+
+  <script>
+    function sendLetter() {
+      alert("手紙の送信機能はこれから追加するよ！");
+    }
+  </script>
+</body>
+</html>
